@@ -1,0 +1,9 @@
+---
+- name: nginx server creation role
+  hosts: testserver
+  become: yes
+  roles:
+    - nginx_install
+
+
+
